@@ -2,8 +2,8 @@
   "users": [
     {
       "username": "alice",
-      "salt": "LRkwrGGCdz83xUkcy7Dhdg==",
-      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$TFJrd3JHR0NkejgzeFVrY3k3RGhkZz09$pFp5YFzxUm+VmNHdTCLIRF9uSIh5JnUietZrnqcz/qE",
+      "salt": "VryvsrITPnhBOEaLgZORsA==",
+      "password_hash": "q4oZuHJ52BhngEvqmlyp0Fy9z64/FXJ+8E/5BxLILE0=",
       "uid": 1001,
       "gid": 1001,
       "groups": [
@@ -18,8 +18,8 @@
     },
     {
       "username": "bob",
-      "salt": "oV6U6QotqO1oNMOMEI4I2w==",
-      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$b1Y2VTZRb3RxTzFvTk1PTUVJNEkydz09$zJjrxFJ+nBGFDzo3kuWNi1vwaQxNjfoKgcTG9NdisSk",
+      "salt": "RmvaPAaIcHKW9ooT/e66Pw==",
+      "password_hash": "wJWw0b3dGN3MB0lMeqPgkWIA/WIv6tE1i5a1mWOcuLU=",
       "uid": 1002,
       "gid": 1002,
       "groups": [
@@ -34,8 +34,8 @@
     },
     {
       "username": "eve",
-      "salt": "a1ui6ABBGtCTxwjZ2gPmSQ==",
-      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$YTF1aTZBQkJHdENUeHdqWjJnUG1TUT09$wbIEsQWucTmeePQOFBZomuTsiqOdn/xbZGmtBS69XTk",
+      "salt": "qOmyYknyMTR9vHU+Aa7AIA==",
+      "password_hash": "hNnJ8LUkpFw4J8WW9G/+Mfac0t0TvajvwWTdHEhWy20=",
       "uid": 1003,
       "gid": 1003,
       "groups": [
@@ -48,8 +48,8 @@
     },
     {
       "username": "charlie",
-      "salt": "0NarRvX+9RDQB8W2t/opAw==",
-      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$ME5hclJ2WCs5UkRRQjhXMnQvb3BBdz09$qkQ/ywHnj6jh0UB/Ee2ly1sHGwYxHJa4tOJooiM82qY",
+      "salt": "1ojhQ4rZOgE/6/gNdw9BLA==",
+      "password_hash": "4LPAIvymwzvHawxzL00j0+5MglTA1FKBAAGC7Qmd6WA=",
       "uid": 1004,
       "gid": 1004,
       "groups": [
@@ -64,8 +64,8 @@
     },
     {
       "username": "admin",
-      "salt": "8SslCw9qWsGjAzar0P8E4Q==",
-      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$OFNzbEN3OXFXc0dqQXphcjBQOEU0UT09$wQoGqjk12V8bhx+Km8wMf7Zhw6w/iwWS867wgkQKLR0",
+      "salt": "j/lezIK3/Y3U8ZzUE6e62Q==",
+      "password_hash": "XPt7MutwCkFdt4FC7g3w6iGA+1P+yoFN6QYPHN2KA2c=",
       "uid": 0,
       "gid": 0,
       "groups": [
