@@ -284,7 +284,11 @@ AUDIT_PATH = "server/audit.jsonl"
 def authorize(user:str, op:str, path:str) -> bool:
     accepted, rbac, mac, dac = composite_rule(user, path, op, True)
     
-    justification_string = f"RBAC:{"passed" if rbac else "denied"} - MAC:{"passed" if mac else "denied"} - DAC:{"passed" if dac else "denied"}"
+    justification_string = (
+        f"RBAC:{'passed' if rbac else 'denied'} - "
+        f"MAC:{'passed' if mac else 'denied'} - "
+        f"DAC:{'passed' if dac else 'denied'}"
+    )
 
     audit_dict = {
         "user": user,
